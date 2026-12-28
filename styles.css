@@ -4,3 +4,28 @@
 @media(max-width:1000px){.site-header{gap:15px}.main-nav{gap:12px}.main-nav a{font-size:10px}.brand-copy strong{font-size:11px}.hero-aside{display:none}.contact-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){.site-header{height:72px;padding:0 18px}.main-nav{display:none;position:absolute;top:72px;inset-inline:0;background:#0b1220;padding:18px 24px 24px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line)}.main-nav.open{display:flex}.main-nav a{font-size:13px;padding:8px}.lang-switch{margin-inline-start:auto}.menu-toggle{display:block;padding:7px 10px}.hero{min-height:610px;padding:90px 25px 95px}.hero h1{font-size:43px;letter-spacing:-1px}.hero-lead{font-size:14px}.hero-actions{align-items:flex-start;flex-direction:column;gap:18px}.section{padding:75px 25px}.section-kicker{margin-bottom:30px}.about-grid,.scope-grid,.contact-head{grid-template-columns:1fr;gap:25px}.about-grid h2,.section-heading h2,.scope-grid h2,.contact-head h2{font-size:39px}.section-heading{display:block}.section-heading p{margin-top:15px}.practice-grid,.maritime-grid{grid-template-columns:1fr}.practice-card{min-height:0}.case-item{grid-template-columns:1fr;gap:10px;padding:22px 0}.case-country{max-width:150px}.process{margin-top:60px}.process-grid{grid-template-columns:1fr 1fr}.contact-section{padding:75px 25px}.contact-grid{grid-template-columns:1fr}.contact-block{min-height:0}.site-footer{flex-wrap:wrap;padding:24px 20px}.site-footer p{order:3;width:100%;margin:0} }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Office identity logo in the open area above the hero headline */
+
+.case-country{align-items:center}
+.case-country .country-name{display:inline-flex;align-items:center;gap:8px;color:inherit}
+.country-flag{font-family:system-ui,sans-serif;font-size:19px;letter-spacing:0;line-height:1}
+.team-count{display:flex;flex-direction:column;gap:5px}
+.team-count span+span{color:var(--gold2)}
+@media(max-width:760px){.hero{padding-top:58px}}
+
+/* Large, subtle office identity behind the hero headline */
+.hero-watermark{position:absolute;z-index:0;inset-inline-end:clamp(10px,5vw,78px);top:50%;transform:translateY(-50%);width:min(54vw,650px);height:auto;max-height:82%;object-fit:contain;opacity:.28;mix-blend-mode:screen;pointer-events:none;filter:saturate(.9) contrast(1.04);border-radius:3px}
+.hero-content{z-index:2}
+.hero:after{z-index:1}
+.country-name{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.country-flag{display:inline-flex;align-items:center;justify-content:center;font-family:system-ui,"Apple Color Emoji","Segoe UI Emoji",sans-serif;font-size:19px;line-height:1;letter-spacing:0;flex:0 0 auto}
+.country-label{display:inline-block}
+.team-count{display:flex;flex-direction:column;gap:5px}
+.team-count span+span{color:var(--gold2)}
+@media(max-width:760px){
+  .hero-watermark{width:min(92vw,470px);max-height:55%;inset-inline-end:50%;top:31%;transform:translate(50%,-50%);opacity:.20}
+  body[dir="ltr"] .hero-watermark{inset-inline-end:50%;transform:translate(50%,-50%)}
+  .case-country{max-width:100%;justify-content:flex-start;gap:14px}
+  .country-flag{font-size:18px}
+}
