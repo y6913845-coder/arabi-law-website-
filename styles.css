@@ -29,3 +29,26 @@
   .case-country{max-width:100%;justify-content:flex-start;gap:14px}
   .country-flag{font-size:18px}
 }
+
+/* Fix office logo visibility on mobile */
+@media (max-width: 760px) {
+  .hero:after {
+    z-index: 0;
+  }
+
+  .hero-watermark {
+    z-index: 1;
+    opacity: 0.35;
+    width: min(92vw, 470px);
+    max-height: 55%;
+    inset-inline-end: 50%;
+    top: 31%;
+    transform: translate(50%, -50%);
+  }
+
+  .hero-content,
+  .hero-aside,
+  .hero-bottom {
+    z-index: 2;
+  }
+}
